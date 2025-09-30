@@ -1,0 +1,9 @@
+class Q4 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        float num = sc.nextFloat();
+        int converted = (int) num;
+        System.out.println("Original: " + num);
+        System.out.println("Converted: " + converted);
+    }
+}

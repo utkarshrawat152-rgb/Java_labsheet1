@@ -1,0 +1,10 @@
+class Q20 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int age = sc.nextInt();
+        char g = sc.next().charAt(0);
+        if ((g == 'M' || g == 'm') && age >= 21) System.out.println("Eligible");
+        else if ((g == 'F' || g == 'f') && age >= 18) System.out.println("Eligible");
+        else System.out.println("Not Eligible");
+    }
+}
